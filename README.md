@@ -5,7 +5,7 @@ It models a simple clothing store database and allows logical queries over produ
 
 
 
-## 📌 Features
+##  Features
 
 - Product categorization (dress, skirt, blouse, jacket)
 - Stock management (in stock / low stock detection)
@@ -15,14 +15,14 @@ It models a simple clothing store database and allows logical queries over produ
 - Rule-based logical queries using Prolog predicates
 
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 - Prolog
 - SWI-Prolog
 
 
 
-## 📂 Project Structure
+##  Project Structure
 
 - `project2.pl` → Main Prolog knowledge base and rules
 - `Programming Languages Term Project II Report.docx` → Project report
