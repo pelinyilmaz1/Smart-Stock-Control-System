@@ -29,7 +29,7 @@ It models a simple clothing store database and allows logical queries over produ
 
 
 
-## 📊 Example Facts
+##  Example Facts
 
 ```prolog
 product(dress1, dress, [red, black], [s,m,l], 10, 750).
